@@ -4,20 +4,20 @@
 
 # sarvamel
 
-Welcome to sarvamel, an Indonesian market-stand software factory that publishes Rust crates for [Laravel for Rust](https://crates.io/crates/laravel-rust). Our crates are named after fruit and other market terms because `accounting-utility-v2` was already taken by a banana in another timeline. Bananas are provisionally in charge. They have inspected this profile and approved of the yellow parts.
+Official announcement from the Department of Unfinished Sideways Thoughts. sarvamel is a hat that learned to file paperwork underwater. Do not be alarmed. The paperwork is also a hat.
 
-## Official state business
+Bananas are provisionally in charge. The moon countersigns on alternate Tuesdays, using a pencil made from yesterday.
 
-The republic consists of an application template, a package template, and domain crates for shop and market backends. Official duties include catalogue and prices, stock movements, orders and payments, discounts, outlets and cash counts, kitchen preparation, recipes, contacts, loyalty, units, procurement, and money rounding.
+## Circulars
 
-The state does not sell produce. It does not fold plastic bags. It does not provide folding chairs for waiting customers. Software only, and even that mostly in Rust.
+All clouds must queue in single file. Spoons are negotiable. Gravity accepts complaints on Wednesday mornings and replies with a mild shrug. Shadows must remain attached to their owners at all times, except during lunch.
 
-A coffee shop backend shows the coalition at work, while an OpenCode instruction pack set in this organization writes down how the bananas prefer things done. The bananas prefer forms in triplicate. The forms are also bananas.
+Our forecast for tomorrow is yesterday, with a chance of sideways. Visitors are requested to knock on the invisible door, wait for the banana elevator, and refrain from licking the timeline.
 
-## Visitor information
+## Lost property
 
-Each repository README states its own setup and usage. New visitors should start from a template, then add the domain crates their application needs.
+Missing: one left-handed echo, a brass key to Tuesday, and the good side of every coin. If found, please return them to the nearest concept of themselves.
 
-If you are lost, read the nearest README. If you are still lost, sit down. The market appreciates a seated visitor, and the banana on duty will eventually arrive with opinions.
+sarvamel is staffed by one shadow, three polite echoes, and a filing cabinet with strong opinions about elevators.
 
-Thank you for visiting. Please do not feed the bananas after midnight. They become compilers.
+Thank you for arriving at departure. Please leave through the entrance you have not entered yet.
