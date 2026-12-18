@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/364255233?v=4" alt="sarvamel" width="180" height="180">
 </p>
 
-# sarvamel
+#
 
 Official announcement from the Department of Unfinished Sideways Thoughts. sarvamel is a hat that learned to file paperwork underwater. Do not be alarmed. The paperwork is also a hat.
 
