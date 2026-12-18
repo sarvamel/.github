@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/364255233?v=4" alt="sarvamel" width="120" height="120">
+  <img src="https://avatars.githubusercontent.com/u/364255233?v=4" alt="sarvamel" width="180" height="180">
 </p>
 
 # sarvamel
